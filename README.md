@@ -75,6 +75,4 @@ python src/eda.py
 python src/train.py
 python src/evaluate.py
 
----
 
-## Project Structure
